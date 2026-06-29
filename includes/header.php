@@ -43,22 +43,22 @@ $pageUrl = $pageUrl ?? url(basename($_SERVER['PHP_SELF']));
 <body class="bg-[#F8F9FA] text-[#333333] font-inter">
 <header class="sticky top-0 z-50 bg-white shadow-sm">
     <div class="container mx-auto flex items-center justify-between px-4 py-4">
-        <a href="<?= url('index.php') ?>" class="flex items-center gap-3 font-bold text-lg text-primary">
+        <a href="<?= url('/index.php') ?>" class="flex items-center gap-3 font-bold text-lg text-primary">
             <i class="fas fa-egg fa-lg"></i>
             <span>Golden Eggs & Chicks</span>
         </a>
         <nav class="hidden md:flex items-center gap-6 text-sm text-gray-700">
-            <a href="<?= url('index.php') ?>" class="hover:text-primary">Home</a>
-            <a href="<?= url('shop.php') ?>" class="hover:text-primary">Shop</a>
-            <a href="<?= url('about.php') ?>" class="hover:text-primary">About</a>
-            <a href="<?= url('contact.php') ?>" class="hover:text-primary">Contact</a>
+            <a href="<?= url('/index.php') ?>" class="hover:text-primary">Home</a>
+            <a href="<?= url('/shop.php') ?>" class="hover:text-primary">Shop</a>
+            <a href="<?= url('/about.php') ?>" class="hover:text-primary">About</a>
+            <a href="<?= url('/contact.php') ?>" class="hover:text-primary">Contact</a>
         </nav>
         <div class="flex items-center gap-4">
-            <a href="<?= url('cart.php') ?>" class="text-gray-700 hover:text-primary"><i class="fas fa-shopping-cart"></i></a>
+            <a href="<?= url('/cart.php') ?>" class="text-gray-700 hover:text-primary"><i class="fas fa-shopping-cart"></i></a>
             <?php if (!empty($_SESSION['user_id'])): ?>
-                <a href="<?= url('profile.php') ?>" class="text-sm text-gray-700 hover:text-primary">My Account</a>
+                <a href="<?= url('/profile.php') ?>" class="text-sm text-gray-700 hover:text-primary">My Account</a>
             <?php else: ?>
-                <a href="<?= url('login.php') ?>" class="text-sm text-gray-700 hover:text-primary">Login</a>
+                <a href="<?= url('/login.php') ?>" class="text-sm text-gray-700 hover:text-primary">Login</a>
             <?php endif; ?>
         </div>
         <button class="md:hidden text-gray-700" id="mobileMenuButton"><i class="fas fa-bars"></i></button>
@@ -66,16 +66,16 @@ $pageUrl = $pageUrl ?? url(basename($_SERVER['PHP_SELF']));
 </header>
 <div class="hidden bg-white shadow-sm md:hidden" id="mobileMenu">
     <div class="container mx-auto px-4 py-4 flex flex-col gap-3">
-        <a href="<?= url('index.php') ?>" class="text-gray-700">Home</a>
-        <a href="<?= url('shop.php') ?>" class="text-gray-700">Shop</a>
-        <a href="<?= url('about.php') ?>" class="text-gray-700">About</a>
-        <a href="<?= url('contact.php') ?>" class="text-gray-700">Contact</a>
+        <a href="<?= url('/index.php') ?>" class="text-gray-700">Home</a>
+        <a href="<?= url('/shop.php') ?>" class="text-gray-700">Shop</a>
+        <a href="<?= url('/about.php') ?>" class="text-gray-700">About</a>
+        <a href="<?= url('/contact.php') ?>" class="text-gray-700">Contact</a>
         <?php if (!empty($_SESSION['user_id'])): ?>
-            <a href="<?= url('profile.php') ?>" class="text-gray-700">My Account</a>
-            <a href="<?= url('logout.php') ?>" class="text-gray-700">Logout</a>
+            <a href="<?= url('/profile.php') ?>" class="text-gray-700">My Account</a>
+            <a href="<?= url('/logout.php') ?>" class="text-gray-700">Logout</a>
         <?php else: ?>
-            <a href="<?= url('login.php') ?>" class="text-gray-700">Login</a>
-            <a href="<?= url('register.php') ?>" class="text-gray-700">Register</a>
+            <a href="<?= url('/login.php') ?>" class="text-gray-700">Login</a>
+            <a href="<?= url('/register.php') ?>" class="text-gray-700">Register</a>
         <?php endif; ?>
     </div>
 </div>
