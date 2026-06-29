@@ -25,7 +25,7 @@ require_once __DIR__ . '/includes/header.php';
         </div>
         <div class="reveal rounded-3xl bg-white p-8 shadow-soft transition hover:-translate-y-1">
             <h2 class="text-xl font-semibold text-primary">Best-In-Class Nutrition</h2>
-            <p class="mt-4 text-gray-600">Our feed and production methods support healthier hens, stronger chicks, and better tasting eggs.</p>
+            <p class="mt-4 text-gray-600">Our Main feed and production methods support healthier hens, stronger chicks, and better tasting eggs.</p>
         </div>
         <div class="reveal rounded-3xl bg-white p-8 shadow-soft transition hover:-translate-y-1">
             <h2 class="text-xl font-semibold text-primary">Trusted Farm Delivery</h2>
