@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <rect x="60" y="60" width="1080" height="510" rx="40" fill="#e8f5e9" stroke="#c8e6c9" stroke-width="10"/>
+  <text x="600" y="300" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2e7d32" text-anchor="middle" alignment-baseline="middle">Golden Eggs & Chicks</text>
+  <text x="600" y="360" font-family="Inter, sans-serif" font-size="28" fill="#4f772b" text-anchor="middle" alignment-baseline="middle">Farm e-commerce placeholder image</text>
+</svg>
